@@ -43,4 +43,6 @@ Brauzerda oching: http://127.0.0.1:8000
 
 ## Muallif
 
-Nasrullayev Sunnatillo
+- **F.I.Sh:** Nasrullayev Sunnatillo
+- **Guruh:** SRM002-2
+- **Mavzu:** X va O o‘yini (C + WebAssembly)
