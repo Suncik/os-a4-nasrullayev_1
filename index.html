@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X va O — C + WebAssembly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game">
+  <header class="head">
+    <h1>X va O</h1>
+    <p class="sub">Raqibingiz C tilida yozilgan minimax algoritmi</p>
+  </header>
+
+  <section class="score">
+    <div class="score-item you"><span>Siz (X)</span><strong id="sx">0</strong></div>
+    <div class="score-item draw"><span>Durang</span><strong id="sd">0</strong></div>
+    <div class="score-item ai"><span>Kompyuter (O)</span><strong id="so">0</strong></div>
+  </section>
+
+  <div class="levels" role="radiogroup" aria-label="Qiyinlik">
+    <button class="level" data-level="0">Oson</button>
+    <button class="level" data-level="1">O‘rtacha</button>
+    <button class="level active" data-level="2">Yengilmas</button>
+  </div>
+
+  <div class="board" id="board"></div>
+
+  <p class="status" id="status">C moduli yuklanmoqda…</p>
+
+  <button class="restart" id="restart">Yangi o‘yin</button>
+</main>
+<script src="script.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
